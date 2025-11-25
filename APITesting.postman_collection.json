@@ -1,0 +1,39 @@
+{
+	"info": {
+		"_postman_id": "052761db-13f9-4c60-aaf4-de25bcd945b9",
+		"name": "APITesting",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42605228",
+		"_collection_link": "https://xyz999-9963.postman.co/workspace/Project_30-05~3a7b26e3-ae21-43d4-8281-e9049da44f35/collection/42605228-052761db-13f9-4c60-aaf4-de25bcd945b9?action=share&source=collection_link&creator=42605228"
+	},
+	"item": [
+		{
+			"name": "TC01_UserData",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"firstname\":\"Karuna\",\r\n    \"lastname\":\"Ganji\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://httpbin.org/post",
+					"protocol": "https",
+					"host": [
+						"httpbin",
+						"org"
+					],
+					"path": [
+						"post"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
